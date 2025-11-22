@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taurex Hub - مرکز دانلود نرم‌افزار</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background Pattern -->
+    <div class="background-pattern"></div>
+    <div class="gradient-overlay"></div>
+
+    <!-- Header / Navigation -->
+    <header class="header" id="header">
+        <nav class="nav-container">
+            <div class="logo-container">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="50" cy="50" r="45" fill="none" stroke="url(#goldGradient)" stroke-width="2"/>
+                        <path d="M 30 60 Q 50 40, 70 60" stroke="url(#goldGradient)" stroke-width="3" fill="none"/>
+                        <path d="M 35 65 L 50 50 L 65 65" stroke="url(#goldGradient)" stroke-width="2.5" fill="none"/>
+                        <circle cx="40" cy="55" r="2" fill="url(#goldGradient)"/>
+                        <circle cx="60" cy="55" r="2" fill="url(#goldGradient)"/>
+                        <defs>
+                            <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+                                <stop offset="50%" style="stop-color:#FFA500;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#FFD700;stop-opacity:1" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <span class="logo-text">Taurex Hub</span>
+            </div>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">خانه</a></li>
+                <li><a href="#downloads" class="nav-link">دانلودها</a></li>
+                <li><a href="#categories" class="nav-link">دسته‌بندی‌ها</a></li>
+                <li><a href="#popular" class="nav-link">نرم‌افزارهای محبوب</a></li>
+                <li><a href="#tutorials" class="nav-link">آموزش‌ها</a></li>
+                <li><a href="#blog" class="nav-link">وبلاگ</a></li>
+                <li><a href="#about" class="nav-link">درباره ما</a></li>
+                <li><a href="#contact" class="nav-link">تماس با ما</a></li>
+            </ul>
+            
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="gradient-text">مرکز دانلود نرم‌افزار</span>
+                <span class="hero-subtitle">Taurex Hub</span>
+            </h1>
+            <p class="hero-description">
+                دسترسی سریع و آسان به بهترین نرم‌افزارها با کیفیت بالا و پشتیبانی کامل
+            </p>
+            <div class="hero-buttons">
+                <a href="#downloads" class="btn btn-primary">شروع کنید</a>
+                <a href="#categories" class="btn btn-secondary">مشاهده دسته‌بندی‌ها</a>
+            </div>
+        </div>
+        <div class="hero-particles"></div>
+    </section>
+
+    <!-- Brand Slogan -->
+    <div class="brand-slogan">
+        <p>«تلاش خودت رو بکن، همه‌چی درست خواهد شد»</p>
+    </div>
+
+    <!-- Downloads Section -->
+    <section id="downloads" class="section downloads-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="section-title-icon">📥</span>
+                دانلودها
+            </h2>
+            
+            <!-- Category Showcase -->
+            <div class="category-showcase">
+                <div class="category-card">
+                    <div class="category-icon">💼</div>
+                    <span>اداری</span>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🎨</div>
+                    <span>گرافیک</span>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🎮</div>
+                    <span>بازی</span>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🎵</div>
+                    <span>صوتی و تصویری</span>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🔧</div>
+                    <span>ابزار</span>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🌐</div>
+                    <span>اینترنت</span>
+                </div>
+            </div>
+
+            <!-- Software Grid -->
+            <div class="software-grid" id="softwareGrid">
+                <!-- Software cards will be generated here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="section categories-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="section-title-icon">📂</span>
+                دسته‌بندی‌ها
+            </h2>
+            <div class="categories-grid">
+                <div class="category-large-card">
+                    <div class="category-large-icon">💼</div>
+                    <h3>نرم‌افزارهای اداری</h3>
+                    <p>ابزارهای حرفه‌ای برای کارهای اداری و مدیریتی</p>
+                    <span class="category-count">45 نرم‌افزار</span>
+                </div>
+                <div class="category-large-card">
+                    <div class="category-large-icon">🎨</div>
+                    <h3>گرافیک و طراحی</h3>
+                    <p>ابزارهای طراحی و ویرایش تصویر</p>
+                    <span class="category-count">32 نرم‌افزار</span>
+                </div>
+                <div class="category-large-card">
+                    <div class="category-large-icon">🎮</div>
+                    <h3>بازی و سرگرمی</h3>
+                    <p>بازی‌ها و نرم‌افزارهای سرگرمی</p>
+                    <span class="category-count">28 نرم‌افزار</span>
+                </div>
+                <div class="category-large-card">
+                    <div class="category-large-icon">🎵</div>
+                    <h3>صوتی و تصویری</h3>
+                    <p>پخش‌کننده‌ها و ویرایشگرهای رسانه</p>
+                    <span class="category-count">38 نرم‌افزار</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Software Section -->
+    <section id="popular" class="section popular-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="section-title-icon">⭐</span>
+                نرم‌افزارهای محبوب
+            </h2>
+            <div class="popular-grid" id="popularGrid">
+                <!-- Popular software cards -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Tutorials Section -->
+    <section id="tutorials" class="section tutorials-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="section-title-icon">📚</span>
+                آموزش‌ها
+            </h2>
+            <div class="tutorials-grid">
+                <div class="tutorial-card">
+                    <div class="tutorial-thumbnail"></div>
+                    <h3>نصب و راه‌اندازی نرم‌افزار</h3>
+                    <p>راهنمای کامل نصب و پیکربندی نرم‌افزارها</p>
+                    <a href="#" class="tutorial-link">مشاهده آموزش →</a>
+                </div>
+                <div class="tutorial-card">
+                    <div class="tutorial-thumbnail"></div>
+                    <h3>بهینه‌سازی سیستم</h3>
+                    <p>نکات و ترفندهای افزایش سرعت سیستم</p>
+                    <a href="#" class="tutorial-link">مشاهده آموزش →</a>
+                </div>
+                <div class="tutorial-card">
+                    <div class="tutorial-thumbnail"></div>
+                    <h3>امنیت و حریم خصوصی</h3>
+                    <p>راهکارهای حفظ امنیت و حریم خصوصی</p>
+                    <a href="#" class="tutorial-link">مشاهده آموزش →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="section blog-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="section-title-icon">📝</span>
+                وبلاگ
+            </h2>
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <div class="blog-date">15 دی 1403</div>
+                    <h3>بهترین نرم‌افزارهای 2024</h3>
+                    <p>مروری بر برترین نرم‌افزارهای سال جاری</p>
+                    <a href="#" class="blog-link">ادامه مطلب →</a>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-date">10 دی 1403</div>
+                    <h3>راهنمای انتخاب نرم‌افزار مناسب</h3>
+                    <p>چگونه نرم‌افزار مناسب نیاز خود را انتخاب کنیم</p>
+                    <a href="#" class="blog-link">ادامه مطلب →</a>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-date">5 دی 1403</div>
+                    <h3>به‌روزرسانی‌های جدید</h3>
+                    <p>آخرین به‌روزرسانی‌های نرم‌افزارهای محبوب</p>
+                    <a href="#" class="blog-link">ادامه مطلب →</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="section-title-icon">ℹ️</span>
+                درباره ما
+            </h2>
+            <div class="about-content">
+                <p class="about-text">
+                    Taurex Hub یک پلتفرم پیشرفته برای دانلود و دسترسی به بهترین نرم‌افزارهاست. 
+                    ما با ارائه نرم‌افزارهای با کیفیت و پشتیبانی کامل، تجربه‌ای سریع و راحت را برای کاربران فراهم می‌کنیم.
+                </p>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">نرم‌افزار</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">50K+</div>
+                        <div class="stat-label">دانلود روزانه</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">بدون ویروس</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="section-title-icon">📧</span>
+                تماس با ما
+            </h2>
+            <div class="contact-content">
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="نام" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="ایمیل" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="پیام" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">ارسال پیام</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo-container">
+                        <div class="logo-icon">
+                            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="50" cy="50" r="45" fill="none" stroke="url(#goldGradient)" stroke-width="2"/>
+                                <path d="M 30 60 Q 50 40, 70 60" stroke="url(#goldGradient)" stroke-width="3" fill="none"/>
+                                <path d="M 35 65 L 50 50 L 65 65" stroke="url(#goldGradient)" stroke-width="2.5" fill="none"/>
+                                <circle cx="40" cy="55" r="2" fill="url(#goldGradient)"/>
+                                <circle cx="60" cy="55" r="2" fill="url(#goldGradient)"/>
+                                <defs>
+                                    <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+                                        <stop offset="50%" style="stop-color:#FFA500;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#FFD700;stop-opacity:1" />
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <span class="logo-text">Taurex Hub</span>
+                    </div>
+                    <p class="footer-slogan">«تلاش خودت رو بکن، همه‌چی درست خواهد شد»</p>
+                </div>
+                <div class="footer-links">
+                    <h4>لینک‌های سریع</h4>
+                    <ul>
+                        <li><a href="#home">خانه</a></li>
+                        <li><a href="#downloads">دانلودها</a></li>
+                        <li><a href="#categories">دسته‌بندی‌ها</a></li>
+                        <li><a href="#about">درباره ما</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>پشتیبانی</h4>
+                    <ul>
+                        <li><a href="#contact">تماس با ما</a></li>
+                        <li><a href="#tutorials">آموزش‌ها</a></li>
+                        <li><a href="#blog">وبلاگ</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Taurex Hub. تمامی حقوق محفوظ است.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
